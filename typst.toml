@@ -1,0 +1,11 @@
+[package]
+name = "bundle-tools"
+version = "0.1.0"
+compiler = "0.15.0"
+entrypoint = "src/bundle-tools.typ"
+authors = ["Ants Aare Alamaa <https://github.com/Ants-Aare>"]
+license = "MIT"
+description = "Export more file formats."
+repository = "https://github.com/Ants-Aare/quick-cards"
+categories = ["utility", "scripting"]
+keywords = ["bundle", "export", "csv", "xlsx", "sqlite", "zip", "tar", "gzip", "zstd", "xz", "bzip2", "ics", "vcard", "xml", "hash", "base64", "sql", "file", "save", "encode", "decode"]
